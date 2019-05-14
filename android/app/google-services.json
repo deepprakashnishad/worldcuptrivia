@@ -1,0 +1,56 @@
+{
+  "project_info": {
+    "project_number": "456326806990",
+    "firebase_url": "https://world-cup-trivia-239913.firebaseio.com",
+    "project_id": "world-cup-trivia-239913",
+    "storage_bucket": "world-cup-trivia-239913.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456326806990:android:6c56fe011fdb9b91",
+        "android_client_info": {
+          "package_name": "com.aesm.world_cup_trivia"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "456326806990-ic0m81b6849jg70veje3r2b7kjsvmeu0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aesm.world_cup_trivia",
+            "certificate_hash": "4d29303cd02b0ac4c252d9fd61aa969e5f957cee"
+          }
+        },
+        {
+          "client_id": "456326806990-648vo1lbf0pjq9fuejv2drurfmeecf1o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aesm.world_cup_trivia",
+            "certificate_hash": "f2c69156d4b4e238df572f79f2e852c200c2047c"
+          }
+        },
+        {
+          "client_id": "456326806990-o80e85j8npdg3vql2r9lsorehcvad6gp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIUXBPPkTyM8JWxRNu-6Ix2fQj2ZmFB2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "456326806990-o80e85j8npdg3vql2r9lsorehcvad6gp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

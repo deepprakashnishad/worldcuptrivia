@@ -1,0 +1,7 @@
+{
+  "env": "DEV",
+  "production": "false",
+  "baseurl":"http://192.168.43.107:1337",
+  "app_name": "BANKING",
+  "FCMToken": ""
+}
